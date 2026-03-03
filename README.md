@@ -87,18 +87,21 @@ cd imc-pro-cli
 Bash
 Copy code
 node imcCalculator.js
+
 💡 Conceitos Aplicados
 Programação assíncrona com async/await
 Controle de fluxo com loop while
 Validação de dados no backend
 Separação de responsabilidades
 Clean Code
+
 📚 Objetivo do Projeto
 Este projeto foi desenvolvido como prática de:
 Lógica de programação
 Estruturação de aplicações CLI
 Organização de código em Node.js
 Aplicação de boas práticas
+
 👨‍💻 Autor
 Vitor Dutra Melo
 Backend Developer | Node.js | REST APIs
